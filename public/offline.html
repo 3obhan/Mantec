@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#1A1A1A" />
+    <title>Offline — Mantec | منطک</title>
+    <style>
+      * { box-sizing: border-box; }
+      body {
+        margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+        background: #1A1A1A; color: #f0f0f0;
+        font-family: system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif; text-align: center; padding: 24px;
+      }
+      .card { max-width: 420px; }
+      img { width: 96px; height: 96px; border-radius: 24px; }
+      h1 { font-size: 22px; margin: 20px 0 8px; }
+      p { color: #b0b0b0; line-height: 1.7; margin: 8px 0; }
+      p[dir="rtl"] { direction: rtl; }
+      button {
+        margin-top: 20px; padding: 12px 28px; font-size: 16px; cursor: pointer;
+        background: #2dd4bf; color: #1A1A1A; border: none; border-radius: 12px; font-weight: 700;
+      }
+      button:active { opacity: 0.85; }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <img src="/icons/icon-192.png" alt="Mantec" />
+      <h1>You are offline</h1>
+      <p>Mantec needs an internet connection to analyze text. Please check your connection and try again.</p>
+      <p dir="rtl">شما آفلاین هستید. منطک برای تحلیل متن به اینترنت نیاز دارد. اتصال خود را بررسی کنید و دوباره تلاش کنید.</p>
+      <button onclick="window.location.reload()">Try again / تلاش دوباره</button>
+    </div>
+  </body>
+</html>
