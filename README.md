@@ -29,7 +29,7 @@ https://play.google.com/store/apps/details?id=com.mantec.android
 
 اپلیکیشن منطک در کافه‌بازار:
 
-https://cafebazaar.ir/app/com.mantec.android
+(https://cafebazaar.ir/app/com.mantec.hardo)
 
 
 منطک نسخه‌ای هم دارد که با کلید ای‌پی‌آی خود کاربر کار می‌کند به نام منطچ و به آدرس زیر در دسترس است
